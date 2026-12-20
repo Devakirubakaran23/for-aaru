@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Valley",
+  "description": "An enchanted 3D flower valley that blooms with butterflies, rabbits, wind-swept meadows, and a golden-hour to starry-night firefly reel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
